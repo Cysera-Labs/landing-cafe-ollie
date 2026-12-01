@@ -1,0 +1,690 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ollie's Cafe &amp; Eatery — Alam Sutera, Tangerang</title>
+    <meta
+      name="description"
+      content="Ollie's Cafe & Eatery, Jl. Jalur Sutera No. 20A, Alam Sutera, Tangerang. Coffee, rice bowls, noodles and dumplings. Open daily 7am to 9pm."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" src="/src/main.js"></script>
+  </head>
+
+  <body id="top" class="bg-cream text-ink antialiased">
+    <!-- Info bar -->
+    <div class="hidden border-b border-forest bg-forest sm:block">
+      <div
+        class="mx-auto flex max-w-6xl items-center justify-between px-6 py-3 text-sm text-cream/75"
+      >
+        <p>Jl. Jalur Sutera No. 20A, Alam Sutera, Tangerang</p>
+        <p class="flex items-center gap-6">
+          <span>Open daily, 7am – 9pm</span>
+          <a href="tel:+6282299295758" class="transition hover:text-cream">+62 822-9929-5758</a>
+        </p>
+      </div>
+    </div>
+
+    <!-- Header -->
+    <header
+      data-header
+      class="sticky top-0 z-50 border-b border-transparent bg-cream/0 transition-colors duration-300"
+    >
+      <div class="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 sm:h-20 sm:px-6">
+        <a href="#top" class="flex items-baseline gap-2.5">
+          <span class="font-display text-xl tracking-tight sm:text-2xl">Ollie's</span>
+          <span class="hidden text-[11px] tracking-[0.24em] text-ink-soft uppercase sm:block"
+            >Cafe &amp; Eatery</span
+          >
+        </a>
+
+        <nav class="hidden items-center gap-9 text-base text-ink-soft lg:flex">
+          <a href="#about" class="link-sweep hover:text-ink">About</a>
+          <a href="#menu" class="link-sweep hover:text-ink">Menu</a>
+          <a href="#photos" class="link-sweep hover:text-ink">Photos</a>
+          <a href="#reviews" class="link-sweep hover:text-ink">Reviews</a>
+          <a href="#visit" class="link-sweep hover:text-ink">Visit</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a
+            href="https://www.google.com/maps/dir/?api=1&amp;destination=Ollie%27s%20Cafe%20%26%20Eatery%20Alam%20Sutera%20Tangerang"
+            target="_blank"
+            rel="noopener"
+            class="hidden rounded-full bg-forest px-5 py-2.5 text-sm font-medium text-cream transition hover:bg-clay sm:inline-flex"
+          >
+            Directions
+          </a>
+          <button
+            type="button"
+            data-menu-toggle
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+            aria-label="Toggle menu"
+            class="inline-flex h-11 w-11 items-center justify-center rounded-full border border-ink/15 text-ink transition hover:border-ink/40 lg:hidden"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M4 7h16M4 12h16M4 17h16"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <nav
+        id="mobile-nav"
+        data-mobile-nav
+        class="hidden border-t border-ink/10 bg-cream px-6 py-5 lg:hidden"
+      >
+        <ul class="flex flex-col gap-1 text-base text-ink-soft">
+          <li><a href="#about" class="block py-2">About</a></li>
+          <li><a href="#menu" class="block py-2">Menu</a></li>
+          <li><a href="#photos" class="block py-2">Photos</a></li>
+          <li><a href="#reviews" class="block py-2">Reviews</a></li>
+          <li><a href="#visit" class="block py-2">Visit</a></li>
+          <li>
+            <a
+              href="https://www.google.com/maps/dir/?api=1&amp;destination=Ollie%27s%20Cafe%20%26%20Eatery%20Alam%20Sutera%20Tangerang"
+              target="_blank"
+              rel="noopener"
+              class="mt-1 inline-flex rounded-full bg-ink px-5 py-2.5 font-medium text-cream"
+              >Directions</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="mx-auto max-w-6xl px-5 pt-8 pb-12 sm:px-6 sm:pt-12 sm:pb-16 lg:pt-16 lg:pb-24">
+        <div class="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
+          <div class="reveal">
+            <p class="text-sm tracking-[0.18em] text-clay uppercase">Alam Sutera, Tangerang</p>
+
+            <h1
+              class="font-display mt-4 text-[2rem] leading-[1.1] font-medium tracking-[-0.015em] text-balance sm:mt-5 sm:text-5xl lg:text-6xl"
+            >
+              Coffee, rice bowls and noodles in Alam Sutera
+            </h1>
+
+            <p class="mt-5 max-w-lg text-base leading-relaxed text-ink-soft sm:mt-6 sm:text-lg">
+              Ollie's is a cafe and eatery on Jl. Jalur Sutera. We open at 7am every day and
+              close at 9pm, serving breakfast, lunch and dinner.
+            </p>
+
+            <div class="mt-7 flex flex-col gap-3 sm:mt-8 sm:flex-row sm:flex-wrap sm:items-center">
+              <a
+                href="#menu"
+                class="inline-flex w-full items-center justify-center gap-2 rounded-full bg-clay px-6 py-3.5 text-base font-medium text-cream transition hover:bg-clay-dark sm:w-auto"
+              >
+                See the menu
+              </a>
+              <a
+                href="https://www.google.com/maps/dir/?api=1&amp;destination=Ollie%27s%20Cafe%20%26%20Eatery%20Alam%20Sutera%20Tangerang"
+                target="_blank"
+                rel="noopener"
+                class="inline-flex w-full items-center justify-center gap-2 rounded-full border border-forest/30 px-6 py-3.5 text-base font-medium text-forest transition hover:border-forest hover:bg-forest hover:text-cream sm:w-auto"
+              >
+                Get directions
+              </a>
+            </div>
+
+            <dl class="mt-8 grid grid-cols-2 gap-5 border-t border-ink/10 pt-6 sm:mt-10 sm:flex sm:flex-wrap sm:gap-x-12 sm:gap-y-6 sm:pt-8">
+              <div>
+                <dt class="text-sm text-ink-soft/70">Google rating</dt>
+                <dd class="mt-1 flex items-baseline gap-2">
+                  <span class="font-display text-2xl">4.8</span>
+                  <span class="text-base text-ink-soft">225 reviews</span>
+                </dd>
+              </div>
+              <div>
+                <dt class="text-sm text-ink-soft/70">Hours</dt>
+                <dd class="mt-1 flex items-center gap-2 text-base">
+                  <span
+                    data-open-dot
+                    class="inline-block h-1.5 w-1.5 rounded-full bg-sage"
+                    aria-hidden="true"
+                  ></span>
+                  <span data-open-status>Open daily, 7am – 9pm</span>
+                </dd>
+              </div>
+              <div>
+                <dt class="text-sm text-ink-soft/70">Seating</dt>
+                <dd class="mt-1 text-base">Indoor and outdoor</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="reveal">
+            <div class="overflow-hidden rounded-3xl">
+              <img
+                src="/images/hero.webp"
+                alt="Inside Ollie's Cafe & Eatery, with wooden tables, green walls and red lanterns"
+                width="1400"
+                height="1050"
+                class="animate-image-in aspect-[4/3] w-full object-cover"
+              />
+            </div>
+            <p class="mt-3 text-sm text-ink-soft/70">Photo from the cafe's Google Maps listing.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Marquee -->
+      <div class="border-y border-forest/30 bg-forest py-3 text-cream sm:py-4">
+        <div
+          class="marquee-track overflow-hidden [mask-image:linear-gradient(90deg,transparent,black_6%,black_94%,transparent)]"
+        >
+          <div class="flex w-max animate-marquee">
+            <div class="flex shrink-0 items-center gap-6 pr-6 text-xs tracking-[0.14em] uppercase sm:gap-8 sm:pr-8 sm:text-sm sm:tracking-[0.22em]">
+              <span>Butadon</span><span class="text-gold" aria-hidden="true">•</span>
+              <span>Li rou fan</span><span class="text-gold" aria-hidden="true">•</span>
+              <span>Chicken katsu curry</span><span class="text-gold" aria-hidden="true">•</span>
+              <span>Chicken salted egg</span><span class="text-gold" aria-hidden="true">•</span>
+              <span>Yangnyeom chicken</span><span class="text-gold" aria-hidden="true">•</span>
+              <span>Nasi goreng rendang</span><span class="text-gold" aria-hidden="true">•</span>
+              <span>Nasi goreng kampung</span><span class="text-gold" aria-hidden="true">•</span>
+              <span>Nasi putih</span><span class="text-gold" aria-hidden="true">•</span>
+              <span>Butamen</span><span class="text-gold" aria-hidden="true">•</span>
+              <span>Yam mie</span><span class="text-gold" aria-hidden="true">•</span>
+              <span>Yam kwetiau</span><span class="text-gold" aria-hidden="true">•</span>
+              <span>Mala mie</span><span class="text-gold" aria-hidden="true">•</span>
+              <span>Chicken porridge</span><span class="text-gold" aria-hidden="true">•</span>
+              <span>Pork wonton soup</span><span class="text-gold" aria-hidden="true">•</span>
+              <span>Pork gyoza</span><span class="text-gold" aria-hidden="true">•</span>
+              <span>Hekeng</span><span class="text-gold" aria-hidden="true">•</span>
+              <span>Cappuccino</span><span class="text-gold" aria-hidden="true">•</span>
+              <span>Cafe latte</span><span class="text-gold" aria-hidden="true">•</span>
+              <span>Long black</span><span class="text-gold" aria-hidden="true">•</span>
+              <span>Iced coffee</span><span class="text-gold" aria-hidden="true">•</span>
+              <span>House tea</span><span class="text-gold" aria-hidden="true">•</span>
+              <span>Iced tea</span><span class="text-gold" aria-hidden="true">•</span>
+              <span>Seasonal iced drinks</span><span class="text-gold" aria-hidden="true">•</span>
+            </div>
+            <div
+              class="flex shrink-0 items-center gap-6 pr-6 text-xs tracking-[0.14em] uppercase sm:gap-8 sm:pr-8 sm:text-sm sm:tracking-[0.22em]"
+              aria-hidden="true"
+            >
+              <span>Butadon</span><span class="text-gold" aria-hidden="true">•</span>
+              <span>Li rou fan</span><span class="text-gold" aria-hidden="true">•</span>
+              <span>Chicken katsu curry</span><span class="text-gold" aria-hidden="true">•</span>
+              <span>Chicken salted egg</span><span class="text-gold" aria-hidden="true">•</span>
+              <span>Yangnyeom chicken</span><span class="text-gold" aria-hidden="true">•</span>
+              <span>Nasi goreng rendang</span><span class="text-gold" aria-hidden="true">•</span>
+              <span>Nasi goreng kampung</span><span class="text-gold" aria-hidden="true">•</span>
+              <span>Nasi putih</span><span class="text-gold" aria-hidden="true">•</span>
+              <span>Butamen</span><span class="text-gold" aria-hidden="true">•</span>
+              <span>Yam mie</span><span class="text-gold" aria-hidden="true">•</span>
+              <span>Yam kwetiau</span><span class="text-gold" aria-hidden="true">•</span>
+              <span>Mala mie</span><span class="text-gold" aria-hidden="true">•</span>
+              <span>Chicken porridge</span><span class="text-gold" aria-hidden="true">•</span>
+              <span>Pork wonton soup</span><span class="text-gold" aria-hidden="true">•</span>
+              <span>Pork gyoza</span><span class="text-gold" aria-hidden="true">•</span>
+              <span>Hekeng</span><span class="text-gold" aria-hidden="true">•</span>
+              <span>Cappuccino</span><span class="text-gold" aria-hidden="true">•</span>
+              <span>Cafe latte</span><span class="text-gold" aria-hidden="true">•</span>
+              <span>Long black</span><span class="text-gold" aria-hidden="true">•</span>
+              <span>Iced coffee</span><span class="text-gold" aria-hidden="true">•</span>
+              <span>House tea</span><span class="text-gold" aria-hidden="true">•</span>
+              <span>Iced tea</span><span class="text-gold" aria-hidden="true">•</span>
+              <span>Seasonal iced drinks</span><span class="text-gold" aria-hidden="true">•</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- About -->
+      <section id="about" class="scroll-mt-24 border-y border-ink/10 bg-blush/70 py-12 sm:py-16 lg:py-24">
+        <div class="mx-auto grid max-w-6xl items-center gap-10 px-5 sm:gap-14 sm:px-6 lg:grid-cols-2">
+          <div class="reveal grid grid-cols-2 gap-2 sm:gap-3">
+            <img
+              src="/images/storefront.webp"
+              alt="The front of Ollie's Cafe & Eatery at night, with the sign lit up"
+              width="1100"
+              height="825"
+              class="col-span-2 aspect-[4/3] w-full rounded-2xl object-cover"
+              loading="lazy"
+            />
+            <img
+              src="/images/interior.webp"
+              alt="Dining room with a green wall, leather bench seating and wooden chairs"
+              width="900"
+              height="1200"
+              class="aspect-[3/4] w-full rounded-2xl object-cover"
+              loading="lazy"
+            />
+            <img
+              src="/images/interior-2.webp"
+              alt="Tables along the wall inside the cafe"
+              width="900"
+              height="1200"
+              class="aspect-[3/4] w-full rounded-2xl object-cover"
+              loading="lazy"
+            />
+          </div>
+
+          <div class="reveal">
+            <p class="text-sm tracking-[0.18em] text-forest uppercase">The cafe</p>
+            <h2 class="font-display mt-4 text-3xl leading-tight font-medium sm:text-4xl lg:text-5xl">
+              About Ollie's
+            </h2>
+            <p class="mt-6 text-base leading-relaxed text-ink-soft sm:text-lg">
+              Ollie's is a family-run cafe and eatery in the Alam Sutera shophouses. The menu is
+              mostly Asian comfort food: pork rice bowls, noodles, dumplings, porridge and fried
+              rice, with coffee, tea and iced drinks through the day.
+            </p>
+            <p class="mt-5 text-base leading-relaxed text-ink-soft sm:text-lg">
+              There are tables inside and a few outside. It's quiet enough to work from in the
+              morning and busy enough for dinner with friends at night. We're open every day from
+              7am to 9pm, and you can pay by card or QR.
+            </p>
+            <p class="mt-5 text-base leading-relaxed text-ink-soft sm:text-lg">
+              If you're staying a while, ask the team about the two hours of free mahjong that
+              comes with any purchase. Parking is in the paid lot nearby.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Menu -->
+      <section id="menu" class="mx-auto max-w-6xl scroll-mt-24 px-5 sm:px-6 py-12 sm:py-16 lg:py-24">
+        <div class="reveal max-w-2xl">
+          <h2 class="font-display text-3xl leading-tight font-medium sm:text-4xl lg:text-5xl">Menu</h2>
+          <p class="mt-5 text-base leading-relaxed text-ink-soft sm:text-lg">
+            Rice bowls, noodles, dumplings and porridge, plus coffee and tea all day. Ask the team
+            for the full drinks list and the day's specials.
+          </p>
+        </div>
+
+        <div class="mt-10 grid gap-8 sm:mt-12 sm:gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
+          <div class="reveal space-y-3">
+            <img
+              src="/images/butadon.webp"
+              alt="Butadon: grilled pork over rice with spinach and sesame"
+              width="1000"
+              height="750"
+              class="aspect-[4/3] w-full rounded-2xl object-cover"
+              loading="lazy"
+            />
+            <img
+              src="/images/spread.webp"
+              alt="A table of rice bowls, iced coffee and cake"
+              width="608"
+              height="1080"
+              class="aspect-[4/3] w-full rounded-2xl object-cover"
+              loading="lazy"
+            />
+          </div>
+
+          <div class="grid gap-x-14 gap-y-10 sm:grid-cols-2">
+            <div class="reveal space-y-10">
+              <div>
+                <h3
+                  class="border-b border-ink/15 pb-3 text-sm tracking-[0.18em] text-clay uppercase"
+                >
+                  Rice
+                </h3>
+                <ul class="mt-2 text-base sm:text-lg">
+                  <li class="border-b border-ink/10 py-3">Butadon</li>
+                  <li class="border-b border-ink/10 py-3">Li rou fan</li>
+                  <li class="border-b border-ink/10 py-3">Chicken katsu curry</li>
+                  <li class="border-b border-ink/10 py-3">Chicken salted egg</li>
+                  <li class="border-b border-ink/10 py-3">Yangnyeom chicken</li>
+                  <li class="border-b border-ink/10 py-3">Nasi goreng rendang</li>
+                  <li class="border-b border-ink/10 py-3">Nasi goreng kampung</li>
+                  <li class="py-3">Nasi putih</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="reveal space-y-10">
+              <div>
+                <h3
+                  class="border-b border-ink/15 pb-3 text-sm tracking-[0.18em] text-gold-deep uppercase"
+                >
+                  Noodles
+                </h3>
+                <ul class="mt-2 text-base sm:text-lg">
+                  <li class="border-b border-ink/10 py-3">Butamen</li>
+                  <li class="border-b border-ink/10 py-3">Yam mie</li>
+                  <li class="border-b border-ink/10 py-3">Yam kwetiau</li>
+                  <li class="py-3">Mala mie</li>
+                </ul>
+              </div>
+
+              <div>
+                <h3
+                  class="border-b border-ink/15 pb-3 text-sm tracking-[0.18em] text-forest uppercase"
+                >
+                  Dumplings &amp; porridge
+                </h3>
+                <ul class="mt-2 text-base sm:text-lg">
+                  <li class="border-b border-ink/10 py-3">Chicken porridge</li>
+                  <li class="border-b border-ink/10 py-3">Pork wonton soup</li>
+                  <li class="border-b border-ink/10 py-3">Pork gyoza</li>
+                  <li class="py-3">Hekeng</li>
+                </ul>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="reveal mt-14">
+          <h3 class="border-b border-ink/15 pb-3 text-sm tracking-[0.18em] text-berry uppercase">
+            Drinks
+          </h3>
+          <ul class="mt-2 grid text-base sm:grid-cols-2 sm:gap-x-14 sm:text-lg lg:grid-cols-3">
+            <li class="border-b border-ink/10 py-3">Cappuccino</li>
+            <li class="border-b border-ink/10 py-3">Cafe latte</li>
+            <li class="border-b border-ink/10 py-3">Long black</li>
+            <li class="border-b border-ink/10 py-3">Iced coffee</li>
+            <li class="border-b border-ink/10 py-3">House tea</li>
+            <li class="border-b border-ink/10 py-3">Iced tea</li>
+            <li class="py-3">Seasonal iced drinks</li>
+          </ul>
+        </div>
+
+      </section>
+
+      <!-- Photos -->
+      <section id="photos" class="scroll-mt-24 border-y border-ink/10 bg-cream-deep/50 py-12 sm:py-16 lg:py-24">
+        <div class="mx-auto max-w-6xl px-5 sm:px-6">
+          <div class="reveal flex flex-wrap items-end justify-between gap-3">
+            <h2 class="font-display text-3xl leading-tight font-medium sm:text-4xl lg:text-5xl">Photos</h2>
+            <a
+              href="https://www.google.com/maps/place?q=place_id:ChIJ3UwwwHb7aS4R0E6f8AJe2Eg"
+              target="_blank"
+              rel="noopener"
+              class="text-base text-clay transition hover:text-clay-dark"
+            >
+              All 424 photos on Google Maps
+            </a>
+          </div>
+
+          <div class="mt-6 grid grid-cols-2 gap-2 sm:mt-8 sm:gap-3 md:grid-cols-4">
+            <figure class="reveal overflow-hidden rounded-2xl">
+              <img
+                src="/images/drinks.webp"
+                alt="Two iced drinks in Ollie's glasses on the counter"
+                width="800"
+                height="1422"
+                class="aspect-[3/4] w-full object-cover transition duration-700 hover:scale-[1.04]"
+                loading="lazy"
+              />
+            </figure>
+            <figure class="reveal overflow-hidden rounded-2xl">
+              <img
+                src="/images/butadon.webp"
+                alt="Butadon rice bowl with pork, spinach and sesame"
+                width="1000"
+                height="750"
+                class="aspect-[3/4] w-full object-cover transition duration-700 hover:scale-[1.04]"
+                loading="lazy"
+              />
+            </figure>
+            <figure class="reveal overflow-hidden rounded-2xl">
+              <img
+                src="/images/interior.webp"
+                alt="Green wall and bench seating in the dining room"
+                width="900"
+                height="1200"
+                class="aspect-[3/4] w-full object-cover transition duration-700 hover:scale-[1.04]"
+                loading="lazy"
+              />
+            </figure>
+            <figure class="reveal overflow-hidden rounded-2xl">
+              <img
+                src="/images/salad.webp"
+                alt="Grilled chicken salad with tomatoes and a side of sauce"
+                width="800"
+                height="450"
+                class="aspect-[3/4] w-full object-cover transition duration-700 hover:scale-[1.04]"
+                loading="lazy"
+              />
+            </figure>
+            <figure class="reveal overflow-hidden rounded-2xl">
+              <img
+                src="/images/spread.webp"
+                alt="Rice bowls, kaya toast, cake and iced coffee on a table"
+                width="608"
+                height="1080"
+                class="aspect-[3/4] w-full object-cover transition duration-700 hover:scale-[1.04]"
+                loading="lazy"
+              />
+            </figure>
+            <figure class="reveal overflow-hidden rounded-2xl">
+              <img
+                src="/images/interior-2.webp"
+                alt="Tables and chairs inside the cafe"
+                width="900"
+                height="1200"
+                class="aspect-[3/4] w-full object-cover transition duration-700 hover:scale-[1.04]"
+                loading="lazy"
+              />
+            </figure>
+            <figure class="reveal overflow-hidden rounded-2xl">
+              <img
+                src="/images/storefront.webp"
+                alt="Ollie's Cafe &amp; Eatery shopfront at night"
+                width="1100"
+                height="825"
+                class="aspect-[3/4] w-full object-cover transition duration-700 hover:scale-[1.04]"
+                loading="lazy"
+              />
+            </figure>
+            <figure class="reveal overflow-hidden rounded-2xl">
+              <img
+                src="/images/hero.webp"
+                alt="The dining room with red lanterns hanging from the ceiling"
+                width="1400"
+                height="1050"
+                class="aspect-[3/4] w-full object-cover transition duration-700 hover:scale-[1.04]"
+                loading="lazy"
+              />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Reviews -->
+      <section id="reviews" class="mx-auto max-w-6xl scroll-mt-24 px-5 sm:px-6 py-12 sm:py-16 lg:py-24">
+        <div class="reveal flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
+          <div>
+            <h2 class="font-display text-3xl leading-tight font-medium sm:text-4xl lg:text-5xl">Reviews</h2>
+            <p class="mt-4 max-w-md text-base leading-relaxed text-ink-soft sm:text-lg">
+              What guests say about the food, the coffee and the room.
+            </p>
+          </div>
+
+          <a
+            href="https://www.google.com/maps/place?q=place_id:ChIJ3UwwwHb7aS4R0E6f8AJe2Eg"
+            target="_blank"
+            rel="noopener"
+            class="flex items-center gap-4 self-start rounded-2xl border border-ink/10 bg-cream-deep/40 px-5 py-4 transition hover:border-ink/25 sm:px-6 sm:py-5 md:self-auto"
+          >
+            <span class="font-display text-4xl leading-none text-forest">4.8</span>
+            <span>
+              <span class="block text-base tracking-wide text-clay" aria-hidden="true">
+                ★★★★★
+              </span>
+              <span class="mt-1 block text-sm text-ink-soft">225 Google reviews</span>
+            </span>
+          </a>
+        </div>
+
+        <div class="mt-8 grid gap-4 sm:mt-10 md:grid-cols-3">
+          <figure
+            class="reveal flex flex-col rounded-3xl border border-ink/10 bg-cream-deep/30 p-6 sm:p-7"
+          >
+            <p class="text-base tracking-wide text-gold" aria-hidden="true">★★★★★</p>
+            <blockquote class="mt-4 flex-1 text-lg leading-relaxed text-ink">
+              “Nice place for family and friends. All the food and snacks are delicious, and there
+              are lots of drinks to choose from. The salted egg rice is so good.”
+            </blockquote>
+            <figcaption class="mt-6 flex items-center gap-3 border-t border-ink/10 pt-5">
+              <span
+                class="flex h-10 w-10 items-center justify-center rounded-full bg-clay text-sm font-medium text-cream"
+                aria-hidden="true"
+                >L</span
+              >
+              <span>
+                <span class="block text-base font-medium">Lucy</span>
+                <span class="block text-sm text-ink-soft/70">Local Guide · Google review</span>
+              </span>
+            </figcaption>
+          </figure>
+
+          <figure
+            class="reveal flex flex-col rounded-3xl border border-ink/10 bg-cream-deep/30 p-6 sm:p-7"
+          >
+            <p class="text-base tracking-wide text-gold" aria-hidden="true">★★★★★</p>
+            <blockquote class="mt-4 flex-1 text-lg leading-relaxed text-ink">
+              “A cozy and comfortable atmosphere that works well for both casual meetups and
+              working from the cafe. The space feels well designed and easy to spend a few hours
+              in.”
+            </blockquote>
+            <figcaption class="mt-6 flex items-center gap-3 border-t border-ink/10 pt-5">
+              <span
+                class="flex h-10 w-10 items-center justify-center rounded-full bg-forest text-sm font-medium text-cream"
+                aria-hidden="true"
+                >G</span
+              >
+              <span>
+                <span class="block text-base font-medium">Gilbert Devlin Julian</span>
+                <span class="block text-sm text-ink-soft/70">Local Guide · Google review</span>
+              </span>
+            </figcaption>
+          </figure>
+
+          <figure
+            class="reveal flex flex-col rounded-3xl border border-ink/10 bg-cream-deep/30 p-6 sm:p-7"
+          >
+            <p class="text-base tracking-wide text-gold" aria-hidden="true">★★★★★</p>
+            <blockquote class="mt-4 flex-1 text-lg leading-relaxed text-ink">
+              “The fried rice is the standout for me — the seasoning is just right. The room is
+              decorated nicely too.”
+            </blockquote>
+            <figcaption class="mt-6 flex items-center gap-3 border-t border-ink/10 pt-5">
+              <span
+                class="flex h-10 w-10 items-center justify-center rounded-full bg-berry text-sm font-medium text-cream"
+                aria-hidden="true"
+                >S</span>
+              >
+              <span>
+                <span class="block text-base font-medium">Shinta Lestari</span>
+                <span class="block text-sm text-ink-soft/70">Local Guide · Google review</span>
+              </span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Visit -->
+      <section id="visit" class="scroll-mt-24 border-t border-ink/10 bg-blush/70 py-12 sm:py-16 lg:py-24">
+        <div class="mx-auto grid max-w-6xl gap-10 px-5 sm:px-6 lg:grid-cols-2 lg:gap-16">
+          <div class="reveal">
+            <p class="text-sm tracking-[0.18em] text-clay uppercase">Find us</p>
+            <h2 class="font-display mt-4 text-3xl leading-tight font-medium sm:text-4xl lg:text-5xl">Visit</h2>
+
+            <dl class="mt-8 space-y-7">
+              <div>
+                <dt class="text-sm text-ink-soft/70">Address</dt>
+                <dd class="mt-1.5 text-base sm:text-lg leading-relaxed">
+                  Ruko Alam Sutera, Jl. Jalur Sutera No. 20A,<br class="hidden sm:block" />
+                  Kunciran, Kec. Pinang, Kota Tangerang,<br class="hidden sm:block" />
+                  Banten 15143
+                </dd>
+              </div>
+              <div>
+                <dt class="text-sm text-ink-soft/70">Hours</dt>
+                <dd class="mt-1.5 text-base sm:text-lg">Monday to Sunday, 7am – 9pm</dd>
+              </div>
+              <div>
+                <dt class="text-sm text-ink-soft/70">Phone</dt>
+                <dd class="mt-1.5 text-base sm:text-lg">
+                  <a href="tel:+6282299295758" class="transition hover:text-clay"
+                    >+62 822-9929-5758</a
+                  >
+                </dd>
+              </div>
+              <div>
+                <dt class="text-sm text-ink-soft/70">Parking</dt>
+                <dd class="mt-1.5 text-base sm:text-lg text-ink-soft">Paid parking lot nearby.</dd>
+              </div>
+            </dl>
+
+            <div class="mt-9 flex flex-wrap gap-3">
+              <a
+                href="https://www.google.com/maps/dir/?api=1&amp;destination=Ollie%27s%20Cafe%20%26%20Eatery%20Alam%20Sutera%20Tangerang"
+                target="_blank"
+                rel="noopener"
+                class="inline-flex items-center rounded-full bg-clay px-6 py-3.5 text-base font-medium text-cream transition hover:bg-clay-dark"
+              >
+                Get directions
+              </a>
+              <a
+                href="tel:+6282299295758"
+                class="inline-flex items-center rounded-full border border-ink/15 px-6 py-3.5 text-base font-medium transition hover:border-ink/40"
+              >
+                Call
+              </a>
+            </div>
+          </div>
+
+          <div class="reveal">
+            <div class="h-[360px] overflow-hidden rounded-2xl ring-1 ring-ink/10 lg:h-full lg:min-h-[420px]">
+              <iframe
+                title="Map showing Ollie's Cafe &amp; Eatery in Alam Sutera"
+                src="https://www.google.com/maps?q=Ollie%27s%20Cafe%20%26%20Eatery%2C%20Jl.%20Jalur%20Sutera%20No.kav%2020A%2C%20Alam%20Sutera%2C%20Tangerang&amp;output=embed"
+                width="100%"
+                height="100%"
+                style="border: 0"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-forest text-cream/75">
+      <div class="mx-auto max-w-6xl px-5 py-10 sm:px-6 sm:py-12">
+        <div class="flex flex-col justify-between gap-8 sm:flex-row">
+          <div>
+            <p class="font-display text-xl text-cream">Ollie's Cafe &amp; Eatery</p>
+            <p class="mt-2 max-w-xs text-base leading-relaxed">
+              Jl. Jalur Sutera No. 20A, Alam Sutera, Tangerang. Open daily, 7am – 9pm.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-x-6 gap-y-2 text-base">
+            <a href="#menu" class="transition hover:text-cream">Menu</a>
+            <a href="#photos" class="transition hover:text-cream">Photos</a>
+            <a href="#visit" class="transition hover:text-cream">Visit</a>
+            <a href="tel:+6282299295758" class="transition hover:text-cream">Call</a>
+          </div>
+        </div>
+
+        <div
+          class="mt-8 flex flex-col justify-between gap-2 border-t border-cream/10 pt-5 text-sm text-cream/40 sm:flex-row"
+        >
+          <p>© 2026 Ollie's Cafe &amp; Eatery</p>
+          <p>Photos and menu from the cafe's Google Maps listing.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

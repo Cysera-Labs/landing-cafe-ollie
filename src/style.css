@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #faf5ec;
+  --color-cream-deep: #f1e8d8;
+  --color-ink: #211710;
+  --color-ink-soft: #5b4c41;
+  --color-clay: #b4552f;
+  --color-clay-dark: #8d3f1f;
+  --color-sage: #6b7a5e;
+  --color-forest: #2f4a3b;
+  --color-blush: #f6e8de;
+  --color-gold: #b8862f;
+  --color-gold-deep: #7f5a14;
+  --color-berry: #8b3e52;
+
+  --font-display: "Fraunces", ui-serif, Georgia, serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  ::selection {
+    background-color: var(--color-clay);
+    color: var(--color-cream);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-clay);
+    outline-offset: 3px;
+  }
+}
+
+/* Reveal on scroll */
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* Endless marquee: track holds two identical halves, so -50% loops seamlessly */
+.animate-marquee {
+  animation: marquee 60s linear infinite;
+  will-change: transform;
+}
+
+.animate-image-in {
+  animation: image-in 1.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.link-sweep {
+  background-image: linear-gradient(currentColor, currentColor);
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  background-size: 0% 1px;
+  transition: background-size 0.3s ease, color 0.3s ease;
+}
+
+.link-sweep:hover {
+  background-size: 100% 1px;
+}
+
+@keyframes marquee {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes image-in {
+  from {
+    transform: scale(1.08);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .animate-image-in {
+    animation: none;
+  }
+
+  /* The marquee keeps scrolling, just at a calmer pace */
+  .animate-marquee {
+    animation-duration: 80s;
+  }
+}
