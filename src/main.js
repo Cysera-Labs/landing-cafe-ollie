@@ -4,17 +4,23 @@ import './style.css'
 const menuToggle = document.querySelector('[data-menu-toggle]')
 const mobileNav = document.querySelector('[data-mobile-nav]')
 
+const menuIcons = menuToggle ? menuToggle.querySelectorAll('[data-menu-icon]') : []
+
+const setMenuOpen = (open) => {
+  if (!menuToggle || !mobileNav) return
+  menuToggle.setAttribute('aria-expanded', String(open))
+  mobileNav.classList.toggle('hidden', !open)
+  menuIcons.forEach((icon) => {
+    icon.classList.toggle('hidden', icon.dataset.menuIcon !== (open ? 'close' : 'open'))
+  })
+}
+
 menuToggle?.addEventListener('click', () => {
-  const isOpen = menuToggle.getAttribute('aria-expanded') === 'true'
-  menuToggle.setAttribute('aria-expanded', String(!isOpen))
-  mobileNav?.classList.toggle('hidden', isOpen)
+  setMenuOpen(menuToggle.getAttribute('aria-expanded') !== 'true')
 })
 
 mobileNav?.querySelectorAll('a').forEach((link) => {
-  link.addEventListener('click', () => {
-    menuToggle?.setAttribute('aria-expanded', 'false')
-    mobileNav.classList.add('hidden')
-  })
+  link.addEventListener('click', () => setMenuOpen(false))
 })
 
 /* ---------- Header on scroll ---------- */

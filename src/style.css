@@ -64,6 +64,22 @@
   animation: image-in 1.8s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
+/* Mobile / tablet nav panel: replays each time it is un-hidden */
+.animate-panel-in {
+  animation: panel-in 0.34s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* Panel contents arrive one after another (--d sets the delay) */
+.panel-item {
+  animation: panel-item-in 0.5s cubic-bezier(0.16, 1, 0.3, 1) both;
+  animation-delay: var(--d, 0ms);
+}
+
+/* Hamburger / close icon swaps in with a small pop */
+.icon-pop {
+  animation: icon-pop 0.3s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
 .link-sweep {
   background-image: linear-gradient(currentColor, currentColor);
   background-repeat: no-repeat;
@@ -94,6 +110,48 @@
   }
 }
 
+@keyframes panel-in {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes panel-item-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes panel-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes icon-pop {
+  from {
+    opacity: 0;
+    transform: scale(0.7) rotate(-30deg);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -107,6 +165,17 @@
 
   .animate-image-in {
     animation: none;
+  }
+
+  /* Calmer version instead of nothing: fade only, no sliding or popping */
+  .animate-panel-in,
+  .panel-item {
+    animation: panel-fade 0.2s ease both;
+    animation-delay: var(--d, 0ms);
+  }
+
+  .icon-pop {
+    animation: panel-fade 0.2s ease both;
   }
 
   /* The marquee keeps scrolling, just at a calmer pace */
