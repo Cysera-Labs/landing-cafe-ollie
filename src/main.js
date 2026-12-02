@@ -60,7 +60,7 @@ if ('IntersectionObserver' in window) {
   revealItems.forEach((item) => item.classList.add('is-visible'))
 }
 
-/* ---------- Live "open now" badge (Jakarta time) ---------- */
+/* ---------- Badge buka/tutup, waktu Jakarta ---------- */
 const openBadge = document.querySelector('[data-open-status]')
 const openDot = document.querySelector('[data-open-dot]')
 
@@ -78,7 +78,7 @@ if (openBadge) {
   const closes = 21 * 60
   const isOpen = minutesNow >= opens && minutesNow < closes
 
-  openBadge.textContent = isOpen ? 'Open now · closes 9 PM' : 'Closed · opens 7 AM'
+  openBadge.textContent = isOpen ? 'Buka sekarang · tutup 21.00' : 'Tutup · buka 07.00'
   if (openDot) {
     openDot.classList.toggle('bg-sage', isOpen)
     openDot.classList.toggle('bg-clay', !isOpen)
